@@ -39,7 +39,7 @@ codes/Algorithm_codes/alexa/README.md
 codes/Algorithm_codes/stela/README.md
 ```
 
-Most scripts must be launched with `python -m ...` from `codes/Algorithm_codes` so that Python imports resolve correctly.## ECMP backend (nt4python or NetworkX)
+Most scripts must be launched with `python -m ...` from `codes/Algorithm_codes` so that Python imports resolve correctly.
  
 
 ## ECMP backend (nt4python or NetworkX)
