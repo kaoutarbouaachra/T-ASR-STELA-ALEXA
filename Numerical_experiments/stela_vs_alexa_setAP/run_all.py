@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 """
 Role: Run the full STELA vs ALEXA analysis chain.
-
-
 Usage:
     python run_all.py
 """
