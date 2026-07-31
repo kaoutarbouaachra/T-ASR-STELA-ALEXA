@@ -13,3 +13,6 @@ __pycache__/
 
 # results directory
 results/
+
+# csv files 
+*.csv
