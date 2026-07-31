@@ -1,4 +1,4 @@
-
+# figures
 *.png
 
 # python cache
@@ -11,11 +11,5 @@ __pycache__/
 # logs
 *.log
 
-# results
-*.csv
-*.json
-
-venv/
-__pycache__/
-*.pyc
-*.log
+# results directory
+results/
